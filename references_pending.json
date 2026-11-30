@@ -31863,5 +31863,259 @@
     "DOI": "10.1177/14697874261507610",
     "URL": "https://doi.org/10.1177/14697874261507610",
     "container-title": "Active Learning in Higher Education"
+  },
+  {
+    "id": "openalex:W7238757673",
+    "type": "article-journal",
+    "title": "The pedagogy of dyslexic remembering: neurotypicality, memory, and teaching otherwise",
+    "author": [
+      {
+        "family": "Ademolu",
+        "given": "Edward"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          23
+        ]
+      ]
+    },
+    "abstract": "This article examines how neurotypical memory architectures privilege fluent recall, linear sequencing and temporal continuity as measures of pedagogical authority in higher education. Drawing on analytic autoethnography of a contemporaneous archive of dyslexic academic practice, it theorises pedagogical neurotypicality as an epistemic regime that converts mnemonic organisation into judgements of teaching competence. It develops three interconnected concepts: the dyslexic regime of forgetfulness, a patterned cognitive–temporal ecology of uneven retrieval, disrupted sequence and contingent coherence; dyslexic remembering, a salience-led, associative and prosthetically scaffolded epistemic modality through which dispersed knowledge is assembled; and the pedagogy of dyslexic remembering, through which these practices organise explanation, the relational exercise of authority and the production of pedagogical coherence. A composite seminar vignette illustrates how patterned return and distributed infrastructures of remembering reconfigure the organisation of teaching beyond uninterrupted retrieval. The article extends critical pedagogy by relocating critique to the politics of remembering itself.",
+    "DOI": "10.1080/13562517.2026.2767727",
+    "URL": "https://doi.org/10.1080/13562517.2026.2767727",
+    "container-title": "Teaching in Higher Education"
+  },
+  {
+    "id": "openalex:W7239346134",
+    "type": "article-journal",
+    "title": "Teaching excellence as relational practice: an 18-year narrative analysis of award-winning educators at a large public land-grant research university",
+    "author": [
+      {
+        "family": "Vollmer",
+        "given": "Matthew"
+      },
+      {
+        "family": "Schmale",
+        "given": "David G."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          24
+        ]
+      ]
+    },
+    "abstract": "Debates about teaching excellence in higher education are shaped by metrics-driven evaluation frameworks, while research highlights tensions between institutional measures and the relational, affective, and narrative dimensions of teaching valued by educators and students. Limited empirical work has examined how conceptions of teaching excellence develop over time among faculty formally recognized for their teaching. This study uses an 18-year narrative analysis of teaching philosophy statements from award-winning educators at Virginia Tech. Using qualitative narrative methods supported by AI-assisted textual analysis, the study examines how pedagogical values are expressed, sustained, and adapted across periods of institutional and sectoral change. The analysis draws on two temporally distinct corpora: 39 extended teaching philosophy statements written in 2006, representing early digital-era conceptions of teaching excellence, and 18 teaching philosophy statements voluntarily submitted by members of the Academy of Teaching Excellence whose awards span 2009–2024. The institution’s history, including the 2007 campus tragedy and subsequent disruptions such as the COVID-19 pandemic, provides broader context for interpreting these narratives. These materials are complemented by faculty interviews and structured dialogue sessions. Findings indicate continuity in commitments to student-centeredness and intellectual rigor alongside evolving emphasis on relational care, vulnerability, wellbeing, and joy. Together, these patterns characterize teaching excellence as an adaptive relational practice, with implications for institutional recognition systems and higher education policy.",
+    "DOI": "10.1080/03075079.2026.2752362",
+    "URL": "https://doi.org/10.1080/03075079.2026.2752362",
+    "container-title": "Studies in Higher Education"
+  },
+  {
+    "id": "openalex:W7239370248",
+    "type": "article-journal",
+    "title": "Designing a multiphase qualitative study of reflective practice in Advance Higher Education applicants: methodological insights",
+    "author": [
+      {
+        "family": "Sempowicz",
+        "given": "Tracey"
+      },
+      {
+        "family": "Wood",
+        "given": "Kayleen"
+      },
+      {
+        "family": "Hands",
+        "given": "Karen"
+      },
+      {
+        "family": "Johnston",
+        "given": "Craig"
+      },
+      {
+        "family": "Siostrom",
+        "given": "Erin"
+      },
+      {
+        "family": "Craft",
+        "given": "Judy A."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          24
+        ]
+      ]
+    },
+    "abstract": "A multiphase qualitative methodology is presented that fosters critical reflection on the Advance Higher Education (Advance HE) fellowship recognition process, generates data, and promotes multidisciplinary authorship. The growing agenda to professionalise higher education practice in teaching and learning in Australia and the UK has seen an increasing number of university academics engaging in reflective practice towards the attainment of Advance HE fellowship. However, little is known about the reflective practices of applicants, including perceived benefits and limitations for universities and academics. Using a framework of reflective practice and narrative inquiry research, three sequential phases are designed: focus group, semi-structured interviews, and collaborative autoethnographic writing. Each phase provides critical reflection of academics’ experiences while incentivising contributions to scholarly dialogue and publication across several disciplines. The research design provides an innovative methodological framework through which educators reflect beyond the Advance HE process, positioning personal stories about lived experiences as legitimate sources of evidence.",
+    "DOI": "10.1080/1360144x.2026.2764810",
+    "URL": "https://doi.org/10.1080/1360144x.2026.2764810",
+    "container-title": "International Journal for Academic Development"
+  },
+  {
+    "id": "openalex:W7239417632",
+    "type": "article-journal",
+    "title": "Teachers’ TPACK as digital capital and its links to teaching and wellbeing: Cross-country evidence from PISA 2022",
+    "author": [
+      {
+        "family": "Abril",
+        "given": "Jan Michael Vincent"
+      },
+      {
+        "family": "Lee",
+        "given": "Jihyun"
+      },
+      {
+        "family": "Alonzo",
+        "given": "Dennis"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          24
+        ]
+      ]
+    },
+    "abstract": "This study, drawing on a large-scale international dataset of teachers (PISA 2022; N = 44,105), examined the technological components of TPACK as digital capital and their associations with teachers’ instructional and personal capital. Results showed that the relationships among TK, TPK, and TPACK - were consistent across 18 countries/education systems. Furthermore, TPACK was linked to teachers’ instructional capital , conceptualized as self-efficacy in instruction, teacher–student relationships, and classroom management.as well as their personal capital , operationalized as job and teaching satisfaction. Overall, the study positions TPACK as an integrative form of teachers’ digital capital and demonstrates its relevance to both instructional and personal capital . The findings highlight the importance of integrating digital-competence development into ongoing professional learning so that teachers have the capability and confidence to translate digital competence into instructional effectiveness, satisfaction, and wellbeing. Practical implications are discussed.",
+    "DOI": "10.1016/j.compedu.2026.105806",
+    "URL": "https://doi.org/10.1016/j.compedu.2026.105806",
+    "container-title": "Computers & Education"
+  },
+  {
+    "id": "openalex:W7239419173",
+    "type": "article-journal",
+    "title": "Frictionless tools, regulated minds: Designing GenAI diagnostic scaffolding for self-regulated learning in higher education",
+    "author": [
+      {
+        "family": "Xu",
+        "given": "Jun"
+      },
+      {
+        "family": "Wang",
+        "given": "Chengliang"
+      },
+      {
+        "family": "Luo",
+        "given": "Yuying"
+      },
+      {
+        "literal": "杨海亮"
+      },
+      {
+        "family": "Wu",
+        "given": "Huina"
+      },
+      {
+        "family": "Wu",
+        "given": "Yonghe"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          25
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.iheduc.2026.101125",
+    "URL": "https://doi.org/10.1016/j.iheduc.2026.101125",
+    "container-title": "The Internet and Higher Education"
+  },
+  {
+    "id": "openalex:W7240030449",
+    "type": "article-journal",
+    "title": "Becoming a sustainable teacher in contemporary higher education",
+    "author": [
+      {
+        "family": "Papageorgiou",
+        "given": "Vasiliki"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          26
+        ]
+      ]
+    },
+    "abstract": "This article aims to expand the discourse on what it means to be a teacher in today’s fluid and complex higher education sector. By adopting sustainability as a multidimensional lens and metaphor, it develops the concept of becoming a sustainable teacher as a generative way of examining what may sustain university teachers and their practices over time. The study employs an exploratory qualitative design to investigate how a ‘sustainable teacher’ is conceptualised and envisioned by early-career, mid-career and experienced teachers across various disciplines at two UK universities. Data were collected through in-depth semi-structured interviews, complemented by participant-generated reflective accounts. Findings conceptualise a sustainable teacher through interconnected ways of being and becoming, acting and relating. Key characteristics identified include developing critical capabilities, demonstrating genuine care for students and colleagues, integrating sustainability into curriculum, and critically using technologies. Participants associated a sustainable teacher with prioritising wellbeing, practising reflexivity, embodying adaptable and hopeful mindsets, engaging in meaningful collegial interactions and diverse networks, and influencing the wider landscape through scholarship and societal engagement. This study contributes a holistic perspective on university teachers’ roles, practices, and mindsets. It concludes by offering practical implications for teachers, academic developers, researchers, policymakers, and university leaders, aiming to cultivate adaptable educational environments grounded in the principles of sustainability and care.",
+    "DOI": "10.1080/03075079.2026.2766243",
+    "URL": "https://doi.org/10.1080/03075079.2026.2766243",
+    "container-title": "Studies in Higher Education"
+  },
+  {
+    "id": "openalex:W7240091096",
+    "type": "article-journal",
+    "title": "Towards promoting graduate employability through quality teaching in higher education: evidence from DR Congo",
+    "author": [
+      {
+        "family": "Nyondo",
+        "given": "Josias Kakule"
+      },
+      {
+        "family": "Mtawa",
+        "given": "Ntimi Nikusuma"
+      },
+      {
+        "family": "Boniface",
+        "given": "Raymond Mwemezi"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          25
+        ]
+      ]
+    },
+    "abstract": "This study examines how quality teaching enhances graduate employability. The study aimed to identify best teaching practices that enhance graduate employability through the perspectives of academics, alumni, and university leaders in the eastern part of the Democratic Republic of Congo. Using grounded theory design, semi-structured interviews and document analysis led to the development of the holistic empowerment for employability development (HEED) Theory. The theory outlines four fundamental teaching pillars: student vision and aspiration, diversified instructional methods, contextual relevance, and teacher character. The study suggests that employability is influenced by a combination of learner agency, practical engagement, and ethical academic support. The study advocates for reforms in curriculum, enhancement of faculty training, and the establishment of stronger connections between education and industry. This framework would help institutions align educational practices with labour market requirements while fostering holistic student growth.",
+    "DOI": "10.1080/07294360.2026.2749842",
+    "URL": "https://doi.org/10.1080/07294360.2026.2749842",
+    "container-title": "Higher Education Research & Development"
+  },
+  {
+    "id": "openalex:W7240556103",
+    "type": "article-journal",
+    "title": "Constrained legitimacy: rethinking legitimate peripheral participation in prison-based higher education",
+    "author": [
+      {
+        "family": "McGuire",
+        "given": "M"
+      },
+      {
+        "family": "Tong",
+        "given": "Michael K"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          27
+        ]
+      ]
+    },
+    "abstract": "Participation in higher education is conceptualised through indicators of engagement, belonging, and progression, assuming stable conditions that enable continuity of learning. However, such assumptions obscure how participation is shaped in contexts where access and recognition are structurally constrained. This article examines participation within prison-based education as an intensified site of marginalisation, drawing on a reflexive, retrospective analysis of an undergraduate programme delivered in a high-security Scottish prison, interpreted alongside contemporary prison education literature and policy evidence. The study shows that participation is not a stable learner attribute but a contingent and continually re-established achievement, sustained through structured recap, relational recalibration, and peer-supported learning. Extending legitimate peripheral participation, the analysis demonstrates that participation is institutionally governed through the uneven granting and withholding of legitimacy across learning contexts. The article introduces safety-as-pedagogy as the pedagogical construction of relational and intellectual conditions through which participation can be stabilised when continuity cannot be assumed.",
+    "DOI": "10.1080/13562517.2026.2767717",
+    "URL": "https://doi.org/10.1080/13562517.2026.2767717",
+    "container-title": "Teaching in Higher Education"
   }
 ]
