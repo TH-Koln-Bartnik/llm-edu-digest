@@ -1,136 +1,183 @@
 # LLM Education Literature Digest
 
-*Generated: 2026-11-30 19:00:34 UTC*
+*Generated: 2026-12-07 19:06:38 UTC*
 
-**8 new items**
+**11 new items**
 
-## 1. Frictionless tools, regulated minds: Designing GenAI diagnostic scaffolding for self-regulated learning in higher education
+## 1. Temporal reflexivity in higher education: rethinking teaching and research in the age of generative AI
 
-**Authors:** Jun Xu, Chengliang Wang, Yuying Luo, 杨海亮, Huina Wu et al. (6 authors)
+**Authors:** Ayelet Ayalon
 
-**Source:** openalex • The Internet and Higher Education • 2026-11-25
+**Source:** openalex • Teaching in Higher Education • 2026-12-04
+
+**Summary:** The rapid development of generative artificial intelligence (GenAI) challenges the temporal structures through which higher education organizes teaching, research, and knowledge production. Drawing on Rosa’s theory of social acceleration and scholarship on academic temporalities, this article introd...
 
 **Links:**
-- Landing page: https://doi.org/10.1016/j.iheduc.2026.101125
-- DOI: https://doi.org/10.1016/j.iheduc.2026.101125
+- Landing page: https://doi.org/10.1080/13562517.2026.2773071
+- DOI: https://doi.org/10.1080/13562517.2026.2773071
 
-*Relevance score: 12.0*
+*Relevance score: 17.0*
 
 ---
 
-## 2. Teachers’ TPACK as digital capital and its links to teaching and wellbeing: Cross-country evidence from PISA 2022
+## 2. Rethinking language, assessment and academic legitimacy in the age of generative AI
 
-**Authors:** Jan Michael Vincent Abril, Jihyun Lee, Dennis Alonzo
+**Authors:** Manesha Peiris
 
-**Source:** openalex • Computers & Education • 2026-11-24
+**Source:** openalex • Teaching in Higher Education • 2026-12-03
 
-**Summary:** This study, drawing on a large-scale international dataset of teachers (PISA 2022; N = 44,105), examined the technological components of TPACK as digital capital and their associations with teachers’ instructional and personal capital. Results showed that the relationships among TK, TPK, and TPACK -...
+**Summary:** The widespread adoption of generative artificial intelligence (GenAI) in higher education (HE) raises questions extending beyond academic integrity and authorship to how learning and academic achievement are recognised and assessed. This article offers a critical perspective on these questions, argu...
 
 **Links:**
-- Landing page: https://doi.org/10.1016/j.compedu.2026.105806
-- PDF: https://www.sciencedirect.com/science/article/pii/S0360131526002460/pdf
-- DOI: https://doi.org/10.1016/j.compedu.2026.105806
+- Landing page: https://doi.org/10.1080/13562517.2026.2769481
+- DOI: https://doi.org/10.1080/13562517.2026.2769481
+
+*Relevance score: 17.0*
+
+---
+
+## 3. “This is really challenging, but it’s full of opportunity”: the paradox of teaching as international academics in the UAE
+
+**Authors:** Mustafa Aydoğan, Esra KAPTAN İZMİR
+
+**Source:** openalex • Higher Education Research & Development • 2026-12-03
+
+**Summary:** This qualitative case study examines the teaching experiences of international academics (IAs) working in higher education institutions in the United Arab Emirates (UAE). The study explores how IAs navigate teaching in Emirati-majority classrooms within a broader multinational higher education syste...
+
+**Links:**
+- Landing page: https://doi.org/10.1080/07294360.2026.2756469
+- DOI: https://doi.org/10.1080/07294360.2026.2756469
+
+*Relevance score: 9.0*
+
+---
+
+## 4. Global networks in higher education: The evolution of international branch campuses
+
+**Authors:** Stefano Ghinoi, Katharina Greve, Katharina De Vita
+
+**Source:** openalex • Higher Education • 2026-11-30
+
+**Summary:** International Branch Campuses (IBCs) are one of the most prominent manifestations of globalisation in the Higher Education sector. Their diffusion has grown substantially in recent years, despite concerns about their financial viability and their vulnerability to geopolitical shocks. In a field domi...
+
+**Links:**
+- Landing page: https://doi.org/10.1007/s10734-026-01785-0
+- PDF: https://link.springer.com/content/pdf/10.1007/s10734-026-01785-0.pdf
+- DOI: https://doi.org/10.1007/s10734-026-01785-0
 
 *Relevance score: 8.0*
 
 ---
 
-## 3. Becoming a sustainable teacher in contemporary higher education
+## 5. Towards democracy-as-becoming in higher education: aesthetic and embodied learning for democracy in three European contexts
 
-**Authors:** Vasiliki Papageorgiou
+**Authors:** Monika Pažur, Pauliina Jääskeläinen, Sandra Wallenius-Korkalo, Kardelen Dilara CAZGIR, Susanne Maria Weber et al. (7 authors)
 
-**Source:** openalex • Studies in Higher Education • 2026-11-26
+**Source:** openalex • Teaching in Higher Education • 2026-12-04
 
-**Summary:** This article aims to expand the discourse on what it means to be a teacher in today’s fluid and complex higher education sector. By adopting sustainability as a multidimensional lens and metaphor, it develops the concept of becoming a sustainable teacher as a generative way of examining what may sus...
+**Summary:** This article explores how democracy-as-becoming, understood as a fluid, relational, and unfinished process, takes shape within higher education through aesthetic and embodied co-learning. Drawing on qualitative research conducted within the AECED project, it examines how democratic relations are ena...
 
 **Links:**
-- Landing page: https://doi.org/10.1080/03075079.2026.2766243
-- PDF: https://www.tandfonline.com/doi/pdf/10.1080/03075079.2026.2766243?needAccess=true
-- DOI: https://doi.org/10.1080/03075079.2026.2766243
+- Landing page: https://doi.org/10.1080/13562517.2026.2773728
+- PDF: https://www.tandfonline.com/doi/pdf/10.1080/13562517.2026.2773728?needAccess=true
+- DOI: https://doi.org/10.1080/13562517.2026.2773728
 
 *Relevance score: 8.0*
 
 ---
 
-## 4. Teaching excellence as relational practice: an 18-year narrative analysis of award-winning educators at a large public land-grant research university
+## 6. How do teaching delivery types associate with student attainment in higher education? A multilevel analysis
 
-**Authors:** Matthew Vollmer, David G. Schmale
+**Authors:** Yiyi Tan, Benjamin Hart, James D. Pickering
 
-**Source:** openalex • Studies in Higher Education • 2026-11-24
+**Source:** openalex • Teaching in Higher Education • 2026-12-04
 
-**Summary:** Debates about teaching excellence in higher education are shaped by metrics-driven evaluation frameworks, while research highlights tensions between institutional measures and the relational, affective, and narrative dimensions of teaching valued by educators and students. Limited empirical work has...
+**Summary:** This study investigates how teaching delivery types associate with academic performance across intersectional groups. Applying a Bourdieusian framework (habitus, field and capital), we conceptualise delivery types as pedagogical ‘fields’ offering varying access to the ‘rules of the game’ – the insti...
 
 **Links:**
-- Landing page: https://doi.org/10.1080/03075079.2026.2752362
-- PDF: https://www.tandfonline.com/doi/pdf/10.1080/03075079.2026.2752362?needAccess=true
-- DOI: https://doi.org/10.1080/03075079.2026.2752362
+- Landing page: https://doi.org/10.1080/13562517.2026.2773066
+- DOI: https://doi.org/10.1080/13562517.2026.2773066
 
 *Relevance score: 8.0*
 
 ---
 
-## 5. Constrained legitimacy: rethinking legitimate peripheral participation in prison-based higher education
+## 7. Between lecturer and guest: a utoethnographic reflections on teaching critical thinking in the UAE
 
-**Authors:** M McGuire, Michael K Tong
+**Authors:** Ray Ahern
 
-**Source:** openalex • Teaching in Higher Education • 2026-11-27
+**Source:** openalex • Teaching in Higher Education • 2026-12-04
 
-**Summary:** Participation in higher education is conceptualised through indicators of engagement, belonging, and progression, assuming stable conditions that enable continuity of learning. However, such assumptions obscure how participation is shaped in contexts where access and recognition are structurally con...
+**Summary:** Teaching across cultures is often understood as a process of adapting pedagogical practice to educational contexts. Less attention has been paid to how such encounters reshape the educator. Drawing on analytic autoethnography, this article examines three classroom encounters from my work as a Wester...
 
 **Links:**
-- Landing page: https://doi.org/10.1080/13562517.2026.2767717
-- PDF: https://www.tandfonline.com/doi/pdf/10.1080/13562517.2026.2767717?needAccess=true
-- DOI: https://doi.org/10.1080/13562517.2026.2767717
+- Landing page: https://doi.org/10.1080/13562517.2026.2772424
+- DOI: https://doi.org/10.1080/13562517.2026.2772424
 
 *Relevance score: 8.0*
 
 ---
 
-## 6. The pedagogy of dyslexic remembering: neurotypicality, memory, and teaching otherwise
+## 8. Are we afraid of Eros? The dominance of anhedonia in higher education
 
-**Authors:** Edward Ademolu
+**Authors:** Paolo Scotton
 
-**Source:** openalex • Teaching in Higher Education • 2026-11-23
+**Source:** openalex • Teaching in Higher Education • 2026-12-03
 
-**Summary:** This article examines how neurotypical memory architectures privilege fluent recall, linear sequencing and temporal continuity as measures of pedagogical authority in higher education. Drawing on analytic autoethnography of a contemporaneous archive of dyslexic academic practice, it theorises pedago...
+**Summary:** This article examines a tendency in higher education: the dominance of a pervasive state of institutionalized anhedonia over educational eroticism. Taking eroticism as a passionate, embodied tension driven by the pursuit of meaning and self-overcoming through encounters with otherness, the article i...
 
 **Links:**
-- Landing page: https://doi.org/10.1080/13562517.2026.2767727
-- PDF: https://www.tandfonline.com/doi/pdf/10.1080/13562517.2026.2767727?needAccess=true
-- DOI: https://doi.org/10.1080/13562517.2026.2767727
+- Landing page: https://doi.org/10.1080/13562517.2026.2773074
+- DOI: https://doi.org/10.1080/13562517.2026.2773074
 
 *Relevance score: 8.0*
 
 ---
 
-## 7. Towards promoting graduate employability through quality teaching in higher education: evidence from DR Congo
+## 9. Drifting beyond academia: a discourse analysis of the self-categorization among graduate students in China
 
-**Authors:** Josias Kakule Nyondo, Ntimi Nikusuma Mtawa, Raymond Mwemezi Boniface
+**Authors:** Guo Jincheng, Lanwei Li, Shu Wang
 
-**Source:** openalex • Higher Education Research & Development • 2026-11-25
+**Source:** openalex • Higher Education Research & Development • 2026-12-02
 
-**Summary:** This study examines how quality teaching enhances graduate employability. The study aimed to identify best teaching practices that enhance graduate employability through the perspectives of academics, alumni, and university leaders in the eastern part of the Democratic Republic of Congo. Using groun...
+**Summary:** Against the backdrop of expanding graduate education and intensifying academic competition in China, self-deprecating online labels such as ‘Jock’ and ‘Drunkard’ have become visible in graduate student discourse. While existing research has examined graduate students’ stress, mental health risks and...
 
 **Links:**
-- Landing page: https://doi.org/10.1080/07294360.2026.2749842
-- DOI: https://doi.org/10.1080/07294360.2026.2749842
+- Landing page: https://doi.org/10.1080/07294360.2026.2766181
+- DOI: https://doi.org/10.1080/07294360.2026.2766181
 
 *Relevance score: 8.0*
 
 ---
 
-## 8. Designing a multiphase qualitative study of reflective practice in Advance Higher Education applicants: methodological insights
+## 10. Beyond community and connection: institutional betrayal and trauma-aware higher education
 
-**Authors:** Tracey Sempowicz, Kayleen Wood, Karen Hands, Craig Johnston, Erin Siostrom et al. (6 authors)
+**Authors:** Sebastian Trew, Rosie Granland, Gemma Ge, Julie M. Kos, Samantha Lilly et al. (10 authors)
 
-**Source:** openalex • International Journal for Academic Development • 2026-11-24
+**Source:** openalex • Higher Education Research & Development • 2026-12-01
 
-**Summary:** A multiphase qualitative methodology is presented that fosters critical reflection on the Advance Higher Education (Advance HE) fellowship recognition process, generates data, and promotes multidisciplinary authorship. The growing agenda to professionalise higher education practice in teaching and l...
+**Summary:** This Comment responds to (Bryce, I., Weston-Hill, B., Gildersleeve, J., Cantrell, K., & Preece, K. (2026). Prioritising relationship, community, and student-centered learning: A systematic literature review of trauma-informed pedagogy in higher education. Higher Education Research & Development, 45(...
 
 **Links:**
-- Landing page: https://doi.org/10.1080/1360144x.2026.2764810
-- PDF: https://www.tandfonline.com/doi/pdf/10.1080/1360144X.2026.2764810?needAccess=true
-- DOI: https://doi.org/10.1080/1360144x.2026.2764810
+- Landing page: https://doi.org/10.1080/07294360.2026.2766196
+- PDF: https://www.tandfonline.com/doi/pdf/10.1080/07294360.2026.2766196?needAccess=true
+- DOI: https://doi.org/10.1080/07294360.2026.2766196
+
+*Relevance score: 8.0*
+
+---
+
+## 11. Assessing students’ perspectives on institutional teaching culture: a validation study
+
+**Authors:** Ken N. Meadows, Debra Dawson, Lindsay Shaw, Erika Kustra
+
+**Source:** openalex • International Journal for Academic Development • 2026-11-30
+
+**Summary:** The Institutional Teaching Culture Perception Survey-Students (ITCPS-S) was designed to assess students’ understanding of the teaching culture at their institutions, as teaching culture has been found to have a strong influence on quality teaching and student success. We explored the psychometric pr...
+
+**Links:**
+- Landing page: https://doi.org/10.1080/1360144x.2026.2758602
+- DOI: https://doi.org/10.1080/1360144x.2026.2758602
 
 *Relevance score: 8.0*
 

@@ -32117,5 +32117,369 @@
     "DOI": "10.1080/13562517.2026.2767717",
     "URL": "https://doi.org/10.1080/13562517.2026.2767717",
     "container-title": "Teaching in Higher Education"
+  },
+  {
+    "id": "openalex:W7241654044",
+    "type": "article-journal",
+    "title": "Global networks in higher education: The evolution of international branch campuses",
+    "author": [
+      {
+        "family": "Ghinoi",
+        "given": "Stefano"
+      },
+      {
+        "family": "Greve",
+        "given": "Katharina"
+      },
+      {
+        "family": "Vita",
+        "given": "Katharina De"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          30
+        ]
+      ]
+    },
+    "abstract": "International Branch Campuses (IBCs) are one of the most prominent manifestations of globalisation in the Higher Education sector. Their diffusion has grown substantially in recent years, despite concerns about their financial viability and their vulnerability to geopolitical shocks. In a field dominated by case studies and often focusing on specific countries, Social Network Analysis is introduced for the first time on an original dataset to study the evolution of the global network of IBCs over time. Results are discussed from a glonacal perspective of Higher Education and reveal the evolution of the position of different countries in the global IBCs network and offer a nuanced understanding of the factors driving IBCs establishment. The analysis performed captures the growing importance, as well as the different positions, of education hubs and the impact of recent environmental turbulence. Our research provides contributions to the literature, methodological advancements and implications for Higher Education practitioners.",
+    "DOI": "10.1007/s10734-026-01785-0",
+    "URL": "https://doi.org/10.1007/s10734-026-01785-0",
+    "container-title": "Higher Education"
+  },
+  {
+    "id": "openalex:W7241963992",
+    "type": "article-journal",
+    "title": "Assessing students’ perspectives on institutional teaching culture: a validation study",
+    "author": [
+      {
+        "family": "Meadows",
+        "given": "Ken N."
+      },
+      {
+        "family": "Dawson",
+        "given": "Debra"
+      },
+      {
+        "family": "Shaw",
+        "given": "Lindsay"
+      },
+      {
+        "family": "Kustra",
+        "given": "Erika"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          30
+        ]
+      ]
+    },
+    "abstract": "The Institutional Teaching Culture Perception Survey-Students (ITCPS-S) was designed to assess students’ understanding of the teaching culture at their institutions, as teaching culture has been found to have a strong influence on quality teaching and student success. We explored the psychometric properties of the ITCPS-S, which measures how much students believe a particular indicator related to quality teaching was present at their institutions, and the importance they placed on that indicator. A total of 1885 undergraduate students from three large Canadian universities completed the ITCPS-S. Exploratory Structural Equation Modelling was conducted and supported the measure’s hypothesized six-levers. The levers evidenced good internal consistency and were significantly and positively correlated with the learning subscale of the Students’ Evaluations of Educational Quality and the cognitive subscale of the Student Engagement Questionnaire. The results provide evidence of the reliability and validity of the measure.",
+    "DOI": "10.1080/1360144x.2026.2758602",
+    "URL": "https://doi.org/10.1080/1360144x.2026.2758602",
+    "container-title": "International Journal for Academic Development"
+  },
+  {
+    "id": "openalex:W7242012663",
+    "type": "article-journal",
+    "title": "Beyond community and connection: institutional betrayal and trauma-aware higher education",
+    "author": [
+      {
+        "family": "Trew",
+        "given": "Sebastian"
+      },
+      {
+        "family": "Granland",
+        "given": "Rosie"
+      },
+      {
+        "family": "Ge",
+        "given": "Gemma"
+      },
+      {
+        "family": "Kos",
+        "given": "Julie M."
+      },
+      {
+        "family": "Lilly",
+        "given": "Samantha"
+      },
+      {
+        "family": "O’Shea",
+        "given": "Amie"
+      },
+      {
+        "family": "Urbanowicz",
+        "given": "Anna"
+      },
+      {
+        "family": "Watson",
+        "given": "Joanne"
+      },
+      {
+        "family": "Dew",
+        "given": "Angela"
+      },
+      {
+        "family": "Smith",
+        "given": "Louisa"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          1
+        ]
+      ]
+    },
+    "abstract": "This Comment responds to (Bryce, I., Weston-Hill, B., Gildersleeve, J., Cantrell, K., & Preece, K. (2026). Prioritising relationship, community, and student-centered learning: A systematic literature review of trauma-informed pedagogy in higher education. Higher Education Research & Development, 45(6), 1622–1643. https://doi.org/10.1080/07294360.2026.2627874) systematic review of trauma-informed pedagogy in higher education, published in this journal, which identified community and connection, student-centred practice, and relational approaches as core themes, consolidating a decade of scattered practitioner literature into a credible evidence base. Yet an important gap remains: it says little about students for whom harm was not specific adversity but institutional violence, caused or enabled by systems that held coercive authority over them. These systems include out-of-home care, juvenile justice, disability services, and prior educational settings, the last especially relevant here. For these students, the university is not a neutral site of learning but another institution asking for trust that similar institutions have already broken. Drawing on the concept of institutional betrayal and its counterpart, institutional courage, we argue that trauma-aware higher education needs to move from classroom technique toward institutional self-scrutiny. A teaching resource built around an established set of six trauma-informed principles illustrates what this looks like in practice. We call for empirical research, almost entirely absent from the current evidence base, that centres the perspectives of students who arrive at university already distrusting institutions, and for accountability that rests with institutions, not only educators.",
+    "DOI": "10.1080/07294360.2026.2766196",
+    "URL": "https://doi.org/10.1080/07294360.2026.2766196",
+    "container-title": "Higher Education Research & Development"
+  },
+  {
+    "id": "openalex:W7242270456",
+    "type": "article-journal",
+    "title": "Drifting beyond academia: a discourse analysis of the self-categorization among graduate students in China",
+    "author": [
+      {
+        "family": "Jincheng",
+        "given": "Guo"
+      },
+      {
+        "family": "Li",
+        "given": "Lanwei"
+      },
+      {
+        "family": "Wang",
+        "given": "Shu"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          2
+        ]
+      ]
+    },
+    "abstract": "Against the backdrop of expanding graduate education and intensifying academic competition in China, self-deprecating online labels such as ‘Jock’ and ‘Drunkard’ have become visible in graduate student discourse. While existing research has examined graduate students’ stress, mental health risks and academic identity difficulties, less is known about how they use online labels to organise stressful experiences, express emotions and negotiate group belonging. Drawing on Self-Categorization Theory, this study conducts an online discourse analysis of publicly available texts from Chinese social media. It examines how non-academic labels become salient, form fit with shared experiences and support the revaluation of academic life. Findings show that these labels condense delayed feedback, peer competition, insufficient support and misunderstanding into recognisable group discourse, helping students identify similar circumstances, confirm group boundaries and temporarily reframe relations among academic work, the body and everyday life.",
+    "DOI": "10.1080/07294360.2026.2766181",
+    "URL": "https://doi.org/10.1080/07294360.2026.2766181",
+    "container-title": "Higher Education Research & Development"
+  },
+  {
+    "id": "openalex:W7242411547",
+    "type": "article-journal",
+    "title": "Are we afraid of Eros? The dominance of anhedonia in higher education",
+    "author": [
+      {
+        "family": "Scotton",
+        "given": "Paolo"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          3
+        ]
+      ]
+    },
+    "abstract": "This article examines a tendency in higher education: the dominance of a pervasive state of institutionalized anhedonia over educational eroticism. Taking eroticism as a passionate, embodied tension driven by the pursuit of meaning and self-overcoming through encounters with otherness, the article illustrates how this tension is significantly depowered within the current context of higher education. In particular, it identifies some institutional and practical developments that are contributing to sanitizing the educational experience, flattening the formative journey and the pedagogical relationship into frictionless, consumeristic transactions. The article argues that, far from being merely an educational issue, this incited state of anhedonia carries relevant socio-political consequences, revealing a broader normalization of desire. Thus, it concludes by advocating for an active, bottom-up resistance, urging educators and students to reclaim higher education institutions as spaces for esthetic, provocative, imaginative, and therefore transformative encounters.",
+    "DOI": "10.1080/13562517.2026.2773074",
+    "URL": "https://doi.org/10.1080/13562517.2026.2773074",
+    "container-title": "Teaching in Higher Education"
+  },
+  {
+    "id": "openalex:W7242581861",
+    "type": "article-journal",
+    "title": "Temporal reflexivity in higher education: rethinking teaching and research in the age of generative AI",
+    "author": [
+      {
+        "family": "Ayalon",
+        "given": "Ayelet"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          4
+        ]
+      ]
+    },
+    "abstract": "The rapid development of generative artificial intelligence (GenAI) challenges the temporal structures through which higher education organizes teaching, research, and knowledge production. Drawing on Rosa’s theory of social acceleration and scholarship on academic temporalities, this article introduces temporal reflexivity as a conceptual framework for understanding these challenges. Using two illustrative cases involving teaching and researching GenAI, the article examines tensions between technological acceleration and established academic practices. It proposes five interrelated dimensions of temporal reflexivity: curricular, pedagogical, research, publication, and institutional. These dimensions highlight how competing temporal demands shape academic decisions and the relevance of knowledge. Rather than advocating continuous adaptation to technological change, temporal reflexivity emphasizes the capacity to critically assess whether, when, and to what extent adaptation is warranted, and when continuity better serves educational and scholarly purposes. The framework offers a conceptual perspective for sustaining meaningful academic practices amid accelerating technological change in contemporary higher education.",
+    "DOI": "10.1080/13562517.2026.2773071",
+    "URL": "https://doi.org/10.1080/13562517.2026.2773071",
+    "container-title": "Teaching in Higher Education"
+  },
+  {
+    "id": "openalex:W7242583908",
+    "type": "article-journal",
+    "title": "Towards democracy-as-becoming in higher education: aesthetic and embodied learning for democracy in three European contexts",
+    "author": [
+      {
+        "family": "Pažur",
+        "given": "Monika"
+      },
+      {
+        "family": "Jääskeläinen",
+        "given": "Pauliina"
+      },
+      {
+        "family": "Wallenius-Korkalo",
+        "given": "Sandra"
+      },
+      {
+        "family": "CAZGIR",
+        "given": "Kardelen Dilara"
+      },
+      {
+        "family": "Weber",
+        "given": "Susanne Maria"
+      },
+      {
+        "family": "Meriläinen",
+        "given": "Susan Carita"
+      },
+      {
+        "family": "Lantela",
+        "given": "Pilvikki"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          4
+        ]
+      ]
+    },
+    "abstract": "This article explores how democracy-as-becoming, understood as a fluid, relational, and unfinished process, takes shape within higher education through aesthetic and embodied co-learning. Drawing on qualitative research conducted within the AECED project, it examines how democratic relations are enacted and experienced across diverse European higher education contexts, situating these practices within institutional conditions. The research reveals how aesthetic and embodied learning for democracy (AELD) through embodied encounters, affective expressions, and relational attunements contributes to pedagogical spaces in which tensions between hierarchy and participation, confidence and vulnerability, and individual and collective responsibility are negotiated. Three themes are identified: the enactment of material-discursive hierarchies, the navigation of affective and epistemic uncertainty, and the embodiment of democracy’s contradictory and dynamic character. Bringing the tensions articulated by these themes into relation, the article advances a wave figuration of democracy-as-becoming, offering a lens that reframes democratic learning as unfolding through oscillations rather than stable resolutions.",
+    "DOI": "10.1080/13562517.2026.2773728",
+    "URL": "https://doi.org/10.1080/13562517.2026.2773728",
+    "container-title": "Teaching in Higher Education"
+  },
+  {
+    "id": "openalex:W7242602033",
+    "type": "article-journal",
+    "title": "Rethinking language, assessment and academic legitimacy in the age of generative AI",
+    "author": [
+      {
+        "family": "Peiris",
+        "given": "Manesha"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          3
+        ]
+      ]
+    },
+    "abstract": "The widespread adoption of generative artificial intelligence (GenAI) in higher education (HE) raises questions extending beyond academic integrity and authorship to how learning and academic achievement are recognised and assessed. This article offers a critical perspective on these questions, arguing that GenAI challenges the extent to which linguistic performance can continue to function as a reliable indicator of disciplinary understanding. Drawing on Bourdieu's concept of cultural capital, it considers how proficiency in institutionally valued forms of academic language can shape perceptions of academic legitimacy and contribute to inequities, particularly for multilingual learners. However, writing is not merely a means of demonstrating knowledge; it can also contribute to the development of learning itself. The article therefore considers the implications of GenAI for both assessment and pedagogy and argues for more inclusive approaches to recognising and evaluating learning in increasingly AI-mediated higher education environments.",
+    "DOI": "10.1080/13562517.2026.2769481",
+    "URL": "https://doi.org/10.1080/13562517.2026.2769481",
+    "container-title": "Teaching in Higher Education"
+  },
+  {
+    "id": "openalex:W7242607376",
+    "type": "article-journal",
+    "title": "“This is really challenging, but it’s full of opportunity”: the paradox of teaching as international academics in the UAE",
+    "author": [
+      {
+        "family": "Aydoğan",
+        "given": "Mustafa"
+      },
+      {
+        "family": "İZMİR",
+        "given": "Esra KAPTAN"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          3
+        ]
+      ]
+    },
+    "abstract": "This qualitative case study examines the teaching experiences of international academics (IAs) working in higher education institutions in the United Arab Emirates (UAE). The study explores how IAs navigate teaching in Emirati-majority classrooms within a broader multinational higher education system and interprets their experiences through Deardorff’s process model of intercultural competence. Semi-structured interviews were conducted with 14 faculty members across five culturally diverse universities in the UAE. Thematic analysis generated four interrelated themes: Impact of diversity in the learning environment, Perceived cultural characteristics of Emirati students, Skills and external outcome: Communication in learning environment, and Strategies for creating an inclusive classroom environment. Participants reported both challenges (e.g., negotiating cultural norms around gender, gifts, and grades, responding to academic integrity concerns) and opportunities (e.g., decolonizing curricula, facilitating sensitive discussions, and cultivating mutual intercultural learning). The findings highlight how IAs’ attitudes, knowledge, and skills develop over time and translate into adaptive teaching practices. We discuss implications for institutional policies and faculty development aimed at supporting interculturally competent teaching in increasingly internationalized higher education systems, within and beyond the UAE.",
+    "DOI": "10.1080/07294360.2026.2756469",
+    "URL": "https://doi.org/10.1080/07294360.2026.2756469",
+    "container-title": "Higher Education Research & Development"
+  },
+  {
+    "id": "openalex:W7242614224",
+    "type": "article-journal",
+    "title": "How do teaching delivery types associate with student attainment in higher education? A multilevel analysis",
+    "author": [
+      {
+        "family": "Tan",
+        "given": "Yiyi"
+      },
+      {
+        "family": "Hart",
+        "given": "Benjamin"
+      },
+      {
+        "family": "Pickering",
+        "given": "James D."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          4
+        ]
+      ]
+    },
+    "abstract": "This study investigates how teaching delivery types associate with academic performance across intersectional groups. Applying a Bourdieusian framework (habitus, field and capital), we conceptualise delivery types as pedagogical ‘fields’ offering varying access to the ‘rules of the game’ – the institutional criteria for success. Data from a UK university reveal that lectures are negatively associated with student attainment, particularly among disadvantaged students, whose habitus may be less aligned with implicit institutional codes. While intensive activities like supervisions show strong positive associations with performance, these benefits are attenuated for lower-SES and underrepresented ethnic groups, likely due to the intimidatory nature of intimate academic spaces. Conversely, seminars may provide a safer ‘middle ground’ for peer-led horizontal scaffolding, while practical classes appear to buffer disadvantage, particularly among lower-SES White students. These findings suggest that traditional transmissive and high-stakes interpersonal teaching reinforce structural inequalities, necessitating inclusive higher education pedagogical policies.",
+    "DOI": "10.1080/13562517.2026.2773066",
+    "URL": "https://doi.org/10.1080/13562517.2026.2773066",
+    "container-title": "Teaching in Higher Education"
+  },
+  {
+    "id": "openalex:W7243951141",
+    "type": "article-journal",
+    "title": "Between lecturer and guest: a utoethnographic reflections on teaching critical thinking in the UAE",
+    "author": [
+      {
+        "family": "Ahern",
+        "given": "Ray"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          4
+        ]
+      ]
+    },
+    "abstract": "Teaching across cultures is often understood as a process of adapting pedagogical practice to educational contexts. Less attention has been paid to how such encounters reshape the educator. Drawing on analytic autoethnography, this article examines three classroom encounters from my work as a Western lecturer in higher education in the United Arab Emirates to explore how authority, legitimacy, and critical thinking were negotiated across cultural and epistemic difference. The analysis considers how these encounters unsettled pedagogical assumptions I had brought into the classroom. Drawing on the concepts of hospitality, the Third Space and epistemic asymmetry, the article explores how pedagogical authority is negotiated in transnational higher education. It presents epistemic humility not as a prior disposition, but as an understanding that emerges through sustained engagement with students, institutions, and unfamiliar educational traditions. In doing so, it offers a relational account of how educators are changed through teaching across epistemic difference.",
+    "DOI": "10.1080/13562517.2026.2772424",
+    "URL": "https://doi.org/10.1080/13562517.2026.2772424",
+    "container-title": "Teaching in Higher Education"
   }
 ]
