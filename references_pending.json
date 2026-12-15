@@ -25888,6 +25888,42 @@
     "publisher": "arXiv"
   },
   {
+    "id": "openalex:W4389850415",
+    "type": "article-journal",
+    "title": "A systematic review on peer teaching in higher education: training, types of instruction, and outcomes",
+    "author": [
+      {
+        "family": "Thurlings",
+        "given": "Marieke C. G."
+      },
+      {
+        "family": "Dekker",
+        "given": "Izaak"
+      },
+      {
+        "family": "Delnoij",
+        "given": "Laurie E. C."
+      },
+      {
+        "family": "Veen",
+        "given": "Jan T. van der"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          6
+        ]
+      ]
+    },
+    "abstract": "This comprehensive study reviewed the literature on formalized and independent peer teaching in higher education, synthesizing what is known from 206 empirical, peer-reviewed studies about how peer teachers were trained, what teaching activities they provided, and the outcomes this yielded for their students and for the peer teachers. The vast majority of the studies were conducted in medical or science domains and involved what was often called peer-assisted learning, while a minority used peer-led team learning, supplemental instruction or peer-assisted study sessions. Training for peer teachers focused on didactical skills, subject-matter knowledge, or both, and was mostly offered before, or before and during teaching. The teaching activities that peer teachers provided were problem/case-based, practical, metacognitive/affective, or a combination thereof, and were mostly part of a course. Both students and peer teachers consistently evaluated the teaching activities and training programs as positive. The training and teaching activities consistently resulted in improved learning outcomes for students and in confidence in teaching skills, communication, and leadership for peer teachers. The findings indicated that peer teaching is a valued and promising practice for higher education, but a theoretical model that structures and explains how specific combinations of training, teaching activities, and outcomes are related is absent. We present a theoretical model to explain the mechanisms of formalized independent peer teaching and we formulate practical guidelines (i.e. modeling, practicing, duration, and supervision) for preparing and training peer teachers.",
+    "DOI": "10.1080/03075079.2026.2771296",
+    "URL": "https://doi.org/10.1080/03075079.2026.2771296",
+    "container-title": "Studies in Higher Education"
+  },
+  {
     "id": "openalex:W4410313713",
     "type": "article-journal",
     "title": "A framework for developing university policies on generative AI governance: a cross-national comparative study",
@@ -32481,5 +32517,204 @@
     "DOI": "10.1080/13562517.2026.2772424",
     "URL": "https://doi.org/10.1080/13562517.2026.2772424",
     "container-title": "Teaching in Higher Education"
+  },
+  {
+    "id": "openalex:W7247748495",
+    "type": "article-journal",
+    "title": "Affective governance in neoliberal higher education: a hermeneutic phenomenology of language teacher educators in Bangladesh",
+    "author": [
+      {
+        "family": "Arafat",
+        "given": "Easir"
+      },
+      {
+        "family": "Sultana",
+        "given": "Shaila"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          7
+        ]
+      ]
+    },
+    "abstract": "This study addresses a critical gap in research on teacher emotion and pedagogical ethics by examining how Language Teacher Educators (LTEs) in Bangladeshi private universities navigate the affective demands of neoliberal higher education. Using hermeneutic phenomenology, it interprets six LTEs’ lived experiences of audit culture and English-medium instruction (EMI), drawing on semi-structured interviews and iterative hermeneutic–affective analysis through a relational–ethical lens. The findings introduce the concept of affective overproduction, a systemic surplus of emotional labour (care, civility, and composure) central to neoliberal governance. Rather than passive compliance, LTEs resisted institutional prescriptions through translanguaging, dialogic care, and fairness-driven assessment as ethical responses to affective governance. By reframing emotion as both control and resource, the study disrupts deficit views of teacher emotion and fosters humane, reflexive cultures in higher education. Recommendations include moderating surveillance, supporting inclusive language practices, and recognizing emotional labour in workload models to sustain justice-oriented pedagogy.",
+    "DOI": "10.1080/13562517.2026.2773733",
+    "URL": "https://doi.org/10.1080/13562517.2026.2773733",
+    "container-title": "Teaching in Higher Education"
+  },
+  {
+    "id": "openalex:W7249484861",
+    "type": "article-journal",
+    "title": "Learning Orchestration: how students coordinate intellectual work across people, texts and generative AI",
+    "author": [
+      {
+        "family": "Wood",
+        "given": "James M."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          9
+        ]
+      ]
+    },
+    "abstract": "Generative AI is now part of a wider learning ecology encompassing teachers, peers, disciplinary literature, exemplars and assessment standards. Its capacity to produce competent-looking work complicates what assessment can establish about learning and judgement. This makes learners’ decisions about which intellectual work to undertake themselves, when to seek help and which contributions to trust or challenge particularly important. A qualitative case study examined fifteen MA Education students completing a staged portfolio with human and AI support. Fifteen final coversheets and five stimulated-recall interviews were analysed thematically, alongside close examinations of two contrasting portfolios. Participants described sequencing resources, evaluating feedback and information against disciplinary knowledge and assessment standards, and sometimes rejecting suggestions or reserving intellectual work for themselves. Analysis developed an initial account of Learning Orchestration: learners’ purposeful coordination of resources and intellectual work through cognitive-metacognitive, epistemic and ethical judgement within teacher-designed environments. Learners’ explanations made aspects of their judgement visible, but documenting their processes did not necessarily provide credible evidence of how that judgement was exercised. Together, the findings inform assessment design that both cultivates learners’ independent, critical judgement and makes consequential decisions examinable through focused, proportionate evidence.",
+    "DOI": "10.1080/02602938.2026.2772352",
+    "URL": "https://doi.org/10.1080/02602938.2026.2772352",
+    "container-title": "Assessment & Evaluation in Higher Education"
+  },
+  {
+    "id": "openalex:W7249599746",
+    "type": "article-journal",
+    "title": "“Everything Starts on My Phone”: Palestinian University Students’ Experiences of ChatGPT Use and Critical Thinking",
+    "author": [
+      {
+        "family": "Jabali",
+        "given": "Oqab"
+      },
+      {
+        "family": "Alawneh",
+        "given": "Yousef Jaber"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          8
+        ]
+      ]
+    },
+    "abstract": "In the rapidly evolving landscape of higher education, generative artificial intelligence (AI) tools such as ChatGPT are increasingly used by students via smartphones. Guided by constructivist and sociocultural perspectives, this study examines Palestinian university students’ perceptions and experiences of using generative AI and how these tools are understood to support critical thinking. A mixed-methods design was employed, combining survey data from 320 students assessing perceived support for logical, analytical, inferential, and evaluative thinking with semi-structured interviews with 12 students exploring usage patterns. Participants reported high levels of perceived AI support across all measured dimensions, with logical thinking receiving the highest mean score (M = 3.95). Significant differences emerged in perceived inferential support by gender, favoring female students (p = .001), and in evaluative thinking by academic discipline, favoring humanities students (p = .023), while no differences were found across academic year levels. Qualitative findings show that students use AI mainly to clarify concepts, summarize lectures, and support academic writing, with substantial variation in engagement depth. Reported concerns include accuracy, overreliance, and ethical uncertainty. AI use is largely student-led and informal, rather than institutionally designed. The findings emphasize the need to distinguish perceived cognitive support from demonstrated learning outcomes and highlight the importance of AI literacy and ethical guidance in Palestinian higher education.",
+    "DOI": "10.1177/14697874261511287",
+    "URL": "https://doi.org/10.1177/14697874261511287",
+    "container-title": "Active Learning in Higher Education"
+  },
+  {
+    "id": "openalex:W7250105041",
+    "type": "article-journal",
+    "title": "Integrating a generative AI-powered tutor agent with adaptive and fixed heuristic scaffolding: Effects on primary school students’ learning outcomes, AI literacy, dialogue depth, and human-AI dialogue transition patterns",
+    "author": [
+      {
+        "family": "Lin",
+        "given": "Yuru"
+      },
+      {
+        "family": "Zhang",
+        "given": "Yi"
+      },
+      {
+        "family": "Tu",
+        "given": "Yun‐Fang"
+      },
+      {
+        "family": "Lu",
+        "given": "Yijie"
+      },
+      {
+        "family": "Li",
+        "given": "Qing"
+      },
+      {
+        "family": "Wan",
+        "given": "Liyong"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          9
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.compedu.2026.105817",
+    "URL": "https://doi.org/10.1016/j.compedu.2026.105817",
+    "container-title": "Computers & Education"
+  },
+  {
+    "id": "openalex:W7250379740",
+    "type": "article-journal",
+    "title": "Exploring Italian university students’ perceptions of generative artificial intelligence: insights from a survey",
+    "author": [
+      {
+        "family": "Ruggieri",
+        "given": "Roberto"
+      },
+      {
+        "family": "Panuccio",
+        "given": "Alessandra"
+      },
+      {
+        "family": "Silvestri",
+        "given": "Luca"
+      },
+      {
+        "family": "Ruggeri",
+        "given": "Marco"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          11
+        ]
+      ]
+    },
+    "abstract": "This study explored Italian university students’ perceptions of GenAI, focusing on perceived benefits, risks, trust, and expectations regarding its integration into higher education. A survey (N = 392) was conducted and the data were analysed using the Mann-Whitney U tests, Principal Component Analysis, reliability analysis, and multiple linear regression. The results showed that students recognise the educational potential of GenAI, particularly for enhancing their understanding of complex concepts (M = 3.90) and improving study efficiency (M = 3.73). Meanwhile, they expressed strong concerns about cognitive dependency (M = 4.02), reduced critical thinking (M = 3.53), and plagiarism (M = 3.87). The PCA identified three latent dimensions: perceived educational benefits, perceived academic risks, and the perceived transformation of the educational system, which together explained 55.6% of the observed variance. In addition, regression analysis identified perceived educational benefits as the strongest predictor of trust in GenAI (R2 = 0.326; β = 0.499; p < 0.001), whereas perceived academic risks showed a weaker negative association. Overall, the findings suggest that universities should prioritise the responsible integration of GenAI through AI literacy, training, and institutional guidelines to promote critical thinking and academic integrity.",
+    "DOI": "10.1080/02602938.2026.2772339",
+    "URL": "https://doi.org/10.1080/02602938.2026.2772339",
+    "container-title": "Assessment & Evaluation in Higher Education"
+  },
+  {
+    "id": "openalex:W7250398080",
+    "type": "article-journal",
+    "title": "Preservice Elementary Teachers’ AI Teaching Efficacy Following a Computational Thinking Module Incorporating AI Education",
+    "author": [
+      {
+        "family": "Kaya",
+        "given": "Erdoğan"
+      },
+      {
+        "family": "Gu",
+        "given": "Dai"
+      },
+      {
+        "family": "Yesılyurt",
+        "given": "Ezgi"
+      },
+      {
+        "family": "Mjavanadze",
+        "given": "Eter"
+      },
+      {
+        "family": "Deniz",
+        "given": "Hasan"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          1
+        ]
+      ]
+    },
+    "abstract": "Preparing elementary teachers to teach artificial intelligence (AI) requires connecting their own learning of AI concepts with opportunities to explain those concepts to children and examine learners’ responses. Course-embedded preparation may build confidence while providing limited experience of this connection. This study examined changes in AI teaching efficacy among 39 preservice elementary teachers across a five-week computational thinking module incorporating AI education, with the main AI-focused activities concentrated in weeks 4 and 5. The updated Synthesis of Qualitative Data model (SQD2) was used to analyze preparation opportunities across the full module. Personal AI teaching efficacy showed a large, statistically significant increase, whereas both dimensions of teaching outcome expectancy showed small, statistically nonsignificant increases. The preparation profile documented repeated opportunities for technological exploration, reflection, and collaborative design, but no opportunities to teach AI to children. These findings extend a pattern previously observed in computational thinking and engineering preparation by identifying a specific configuration of preparation opportunities that may help explain it. The study highlights the need to distinguish developing confidence from opportunities to connect instructional decisions with evidence of student learning. The single-group design does not establish that the module or individual strategies caused the observed changes.",
+    "DOI": "10.1016/j.compedu.2026.105821",
+    "URL": "https://doi.org/10.1016/j.compedu.2026.105821",
+    "container-title": "Computers & Education"
   }
 ]
